@@ -5,13 +5,10 @@
 /**
  * 基础域名配置
  */
-const BASE_URLS = {
-    // 校园网直连
-    campus: "https://jwxt.cqepc.edu.cn/jwglxt"
-};
+const BASE_URL =  "https://jwxt.cqepc.edu.cn/jwglxt";
 
 function getBaseUrl() {
-    return BASE_URLS.campus;
+    return BASE_URL;
 }
 
 /**
